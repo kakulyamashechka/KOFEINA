@@ -1,0 +1,33 @@
+#booking-form {
+    display: grid;
+    gap: 7px;
+    max-width: 420px;
+}
+
+#booking-form label {
+    margin-top: 6px;
+    font-weight: bold;
+}
+
+#booking-form input,
+#booking-form select,
+#booking-form button {
+    box-sizing: border-box;
+    padding: 8px;
+    font: inherit;
+}
+
+#booking-form button {
+    justify-self: start;
+    margin-top: 9px;
+}
+
+#booking-feedback[data-state="error"] {
+    color: #a12616;
+    font-weight: bold;
+}
+
+#booking-feedback[data-state="success"] {
+    color: #236239;
+    font-weight: bold;
+}
